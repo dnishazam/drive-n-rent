@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1780239202;_ci_previous_url|s:41:"https://drivenrent.unisza.work/Main/login";_ci_old_input|a:2:{s:3:"get";a:0:{}s:4:"post";a:3:{s:14:"csrf_test_name";s:32:"64d36893f0144a671be6a13e4c9f9290";s:4:"user";s:6:"danish";s:1:"p";s:9:"Danish123";}}__ci_vars|a:2:{s:13:"_ci_old_input";s:3:"old";s:5:"error";s:3:"old";}error|s:29:"Invalid username or password.";

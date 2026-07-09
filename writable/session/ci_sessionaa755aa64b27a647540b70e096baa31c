@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1766232728;_ci_previous_url|s:41:"https://drivenrent.unisza.work/Main/login";_ci_old_input|a:2:{s:3:"get";a:0:{}s:4:"post";a:3:{s:14:"csrf_test_name";s:32:"e8fefa4187f26b6ad0c11297dbf97c72";s:4:"user";s:5:"johan";s:1:"p";s:6:"123456";}}__ci_vars|a:2:{s:13:"_ci_old_input";s:3:"old";s:5:"error";s:3:"old";}error|s:19:"Username not found.";
